@@ -72,6 +72,6 @@ class AddTwoNumbers {
             System.out.println(curr.data);
             curr = curr.next;
         }
-
+        // Excepted Output: [7, 0, 8]
     }
 }
